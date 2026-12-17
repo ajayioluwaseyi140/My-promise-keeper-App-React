@@ -1,0 +1,17 @@
+export const promiseCategories = [
+  { id: 1, name: "Health & Fitness" },
+  { id: 2, name: "Business" },
+  { id: 3, name: "Community" },
+  { id: 4, name: "Personal" },
+  { id: 5, name: "Family" },
+  { id: 6, name: "Relationship" },
+  { id: 7, name: "Friendship" },
+  { id: 8, name: "Financial" },
+  { id: 9, name: "Career & Work" },
+  { id: 10, name: "Education" },
+  { id: 11, name: "Religious & Spiritual" },
+  { id: 12, name: "Legal & Official" },
+  { id: 13, name: "Travel & Events" },
+  { id: 14, name: "Projects" },
+  { id: 15, name: "Other" },
+];
